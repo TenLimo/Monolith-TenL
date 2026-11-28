@@ -8,26 +8,6 @@
   },
   "states": [
     {
-      "name": "leadwall_gray"
-    },
-    {
-      "name": "leadwall_white"
-    },
-    {
-      "name": "bluewall"
-    },
-    {
-      "name": "bluedoor_1",
-      "delays": [
-        [
-          0.5,
-          0.3,
-          1.0,
-          0.3
-        ]
-      ]
-    },
-    {
       "name": "rootwall"
     }
   ]

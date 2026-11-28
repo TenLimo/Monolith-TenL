@@ -8,25 +8,7 @@
   },
   "states": [
     {
-      "name": "riveted"
-    },
-    {
-      "name": "ancient"
-    },
-    {
-      "name": "cave-dark"
-    },
-    {
       "name": "hive"
-    },
-    {
-      "name": "lunar"
-    },
-    {
-      "name": "trench-top"
-    },
-    {
-      "name": "trench-side"
     }
   ]
 }
